@@ -7,12 +7,20 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       const target = document.querySelector(href);
       if (target) {
         target.scrollIntoView({ behavior: 'smooth' });
+        // Close mobile menu if open
+        document.querySelector('.nav').classList.remove('open');
+        document.querySelector('.menu-toggle').setAttribute('aria-expanded', 'false');
       }
     }
   });
 });
 
-// Optional: highlight nav on scroll (basic)
-window.addEventListener('scroll', () => {
-  // Future enhancement
-});
+// Mobile menu toggle
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
+if (menuToggle && nav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+  });
+}
