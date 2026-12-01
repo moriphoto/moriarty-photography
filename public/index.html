@@ -8,54 +8,59 @@
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="#" data-nav="work">
-      <span class="word">Moriarty</span>
-      <span>Photography</span>
-    </a>
+    <a class="brand" href="#">MORIARTYPHOTOGRAPHY</a>
     <nav class="nav">
-      <button class="grid-btn" data-nav="grid" title="Grid" aria-label="Grid">
-        <i></i><i></i><i></i><i></i>
-      </button>
-      <a href="#" data-nav="about">About</a>
-      <a href="#" data-nav="contact">Contact</a>
+      <div class="dropdown">
+        <a href="#">DOP</a>
+        <div class="dropdown-content">
+          <a href="#showreel">Showreel 2025</a>
+          <a href="#musicvideos">Music Videos</a>
+          <a href="#commercial">Commercial</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#">PHOTOGRAPHY</a>
+        <div class="dropdown-content">
+          <a href="#stilllife">Still Life</a>
+          <a href="#fashion">Fashion</a>
+          <a href="#landscapes">Landscapes</a>
+          <a href="#musicartists">Music Artists</a>
+        </div>
+      </div>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <section id="viewer">
-    <img class="hero" id="hero" alt="">
-    <button class="arrow prev" id="prev" aria-label="Previous">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M30 8 L14 24 L30 40"/></svg>
-    </button>
-    <button class="arrow next" id="next" aria-label="Next">
-      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8 L34 24 L18 40"/></svg>
-    </button>
-    <div class="caption">
-      <div class="kicker" id="kicker">Editorial</div>
-      <h1 id="title"></h1>
-      <p id="note"></p>
-    </div>
-    <div class="counter" id="counter"></div>
+  <section class="hero" id="home">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600" alt="Hero">
+    <div class="overlay">PHOTOGRAPHY</div>
   </section>
 
-  <section id="grid">
-    <div class="tiles" id="tiles"></div>
+  <section class="category" id="fashion">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600" alt="Fashion">
+    <div class="overlay">FASHION</div>
   </section>
 
-  <section class="page" id="about">
-    <div class="page-inner">
-      <h1>About</h1>
-      <div class="rule"></div>
-      <p class="lead">Photographer and cinematographer. Fashion, editorial, campaigns, and motion.</p>
-      <p>Over 25 years in visual production. Still and motion camera systems, strobe and continuous lighting, editing and post-production.</p>
-      <p>Selected clients include Notion, Hero, Pull and Bear, Nike, Schuh, TOMS.</p>
-    </div>
+  <section class="category" id="landscapes">
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600" alt="Landscapes">
+    <div class="overlay">LANDSCAPES</div>
+  </section>
+
+  <section class="category" id="stilllife">
+    <img src="https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=1600" alt="Still Life">
+    <div class="overlay">STILL LIFE</div>
+  </section>
+
+  <section class="category" id="musicartists">
+    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=1600" alt="Music Artists">
+    <div class="overlay">MUSIC ARTISTS</div>
   </section>
 
   <section class="page" id="contact">
     <div class="page-inner">
-      <h1>Contact</h1>
+      <h1>CONTACT</h1>
       <div class="rule"></div>
-      <p>Available for local projects and employment.</p>
+      <p>I'm available for local projects as well as potential employment opportunities. Use the form to inquire about rates and availability, or just to say hi.</p>
       <form name="contact" method="POST" data-netlify="true">
         <label for="name">Name</label>
         <input id="name" name="name" required>
@@ -63,10 +68,18 @@
         <input id="email" name="email" type="email" required>
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="5"></textarea>
-        <button class="btn" type="submit">Send</button>
+        <button class="btn" type="submit">Send Message</button>
       </form>
     </div>
   </section>
+
+  <footer>
+    <span>MORIPHOTO.CO.UK</span>
+    <div class="social">
+      <a href="#">IG</a>
+      <a href="#">IN</a>
+    </div>
+  </footer>
 
   <script src="js/site.js"></script>
 </body>
